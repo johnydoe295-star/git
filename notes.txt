@@ -1,1 +1,3 @@
 Git is my version control system.
+Learning Git properly.
+Git is starting to make sense.
